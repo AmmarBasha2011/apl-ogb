@@ -2,7 +2,7 @@
   "name": "ogb",
   "package": "ogb",
   "version": "1.0.0",
-  "title": "مكتبة ogb — مكتبة ogb للغة APL للغة APL",
+  "title": "مكتبة ogb للغة APL",
   "description": "مكتبة ogb للغة APL. كلمات عربية للغة APL تلف حزمة ogb.",
   "entry": "ogb_funcs.py",
   "license": "PSF-2.0",
