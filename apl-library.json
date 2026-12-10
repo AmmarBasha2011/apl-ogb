@@ -1,20 +1,20 @@
 {
-  "name": "ogb",
-  "package": "ogb",
-  "version": "1.0.0",
-  "title": "مكتبة ogb للغة APL",
-  "description": "مكتبة ogb للغة APL. كلمات عربية للغة APL تلف حزمة ogb.",
-  "entry": "ogb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ogb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ogb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ogb"
+ "name": "ogb",
+ "package": "ogb",
+ "version": "1.0.0",
+ "title": "مكتبة ogb للغة APL",
+ "description": "معايير قياس على الرسوم البيانية بأسماء عربية: مجموعات البيانات والتقييم.",
+ "entry": "ogb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ogb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ogb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ogb"
 }
